@@ -3,8 +3,8 @@ import numpy as np
 from itertools import chain
 from typing import TYPE_CHECKING
 
-from mung.io import read_nodes_from_file, write_nodes_to_file
-from mung.graph import Node
+
+from mung import Node, NotationGraph
 from ...annotations import Annotation, AnnotationType
 from .. import conversion_utils
 from ..formats import Format
@@ -49,7 +49,7 @@ class MuNGHelper(_HelperBase):
     ) -> "FullPage":
         from ...annotations.full_page import FullPage
 
-        nodes = read_nodes_from_file(annot_path.__str__())
+        nodes = NotationGraph.from_file(annot_path).vertices
 
         annots = []
         # process each node
@@ -116,4 +116,4 @@ class MuNGHelper(_HelperBase):
                     data={"confidence": annot.confidence} if with_confidence else {},
                 )
             )
-        write_nodes_to_file(nodes, str(output_path))
+        NotationGraph(nodes).save_to_file(output_path)

@@ -7,7 +7,7 @@ import json
 import matplotlib.pyplot as plt
 import numpy as np
 from PIL import Image
-from mung.node import Node
+from mung import Node
 
 
 def get_num_pixels(filepath) -> tuple[int, int]:
