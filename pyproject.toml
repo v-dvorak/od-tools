@@ -10,7 +10,7 @@ name = "odtools"
 authors = [{ name = "Vojtech Dvorak", email = "dvorak@ufal.mff.cuni.cz" }]
 dependencies = [
     "matplotlib>=3.10.0",
-    "mung @ git+https://github.com/OmniOMR/mung.git@172b45c78cc673e803285526052800d98513ef7c",
+    "mung@git+https://github.com/OmniOMR/mung.git@172b45c78cc673e803285526052800d98513ef7c",
     "numpy>=2.2.2",
     "opencv_python>=4.10.0.84",
     "packaging>=24.2",
@@ -25,7 +25,7 @@ dependencies = [
 ]
 readme = "README.md"
 requires-python = ">=3.11"
-version = "1.1.0"
+version = "2.0.0"
 classifiers = [
     "Programming Language :: Python :: 3",
     "Operating System :: OS Independent",
