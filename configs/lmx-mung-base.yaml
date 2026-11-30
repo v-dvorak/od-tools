@@ -52,6 +52,11 @@ class_mapping:
     # Key signatures
     - "keySignature"
 
+    # Clefs
+    - ["gClef", "gClefChange"]
+    - ["fClef", "fClefChange"]
+    - ["cClef", "cClefChange"]
+
     # Time signatures
     - "timeSignature"
     - "timeSig0"
